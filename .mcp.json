@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "magic-heidi": {
+      "type": "http",
+      "url": "https://mcp.magicheidi.ch/mcp"
+    }
+  }
+}

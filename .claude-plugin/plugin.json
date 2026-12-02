@@ -1,0 +1,25 @@
+{
+  "name": "magic-heidi",
+  "displayName": "Magic Heidi",
+  "version": "1.0.0",
+  "description": "Swiss invoicing and simple bookkeeping for freelancers and sole proprietors: create Swiss QR-bill invoices and quotes, follow up on unpaid invoices, record payments and expenses, and get Swiss VAT right, working in your Magic Heidi account.",
+  "author": {
+    "name": "Magic Heidi",
+    "email": "hello@magicheidi.ch",
+    "url": "https://magicheidi.ch"
+  },
+  "homepage": "https://magicheidi.ch",
+  "repository": "https://github.com/magic-heidi/magic-heidi-claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://magicheidi.ch/en/privacy-policy",
+  "keywords": [
+    "invoicing",
+    "switzerland",
+    "qr-bill",
+    "vat",
+    "mwst",
+    "freelancer",
+    "bookkeeping",
+    "expenses"
+  ]
+}
