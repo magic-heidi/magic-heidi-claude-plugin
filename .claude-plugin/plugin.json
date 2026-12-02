@@ -12,6 +12,7 @@
   "repository": "https://github.com/magic-heidi/magic-heidi-claude-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://magicheidi.ch/en/privacy-policy",
+  "icon": ".claude-plugin/icon.png",
   "keywords": [
     "invoicing",
     "switzerland",
