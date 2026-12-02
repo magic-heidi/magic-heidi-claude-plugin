@@ -12,6 +12,9 @@
   "repository": "https://github.com/magic-heidi/magic-heidi-claude-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://magicheidi.ch/en/privacy-policy",
+  "termsOfServiceUrl": "https://magicheidi.ch/en/terms-of-service",
+  "documentationUrl": "https://magicheidi.ch/tutorials",
+  "supportUrl": "https://magicheidi.ch/en/support",
   "icon": ".claude-plugin/icon.png",
   "keywords": [
     "invoicing",
